@@ -1,0 +1,63 @@
+electricity_96_96_TexFilter_custom_sl96_pl96_embed512_hidden512_bs32_lr0.001_drop0.0_0  
+mse:0.17348583042621613, mae:0.26781225204467773
+
+electricity_96_96_TexFilter_custom_sl96_pl96_embed512_hidden512_bs32_lr0.001_drop0.0_0  
+mse:0.17348583042621613, mae:0.26781225204467773
+
+electricity_96_96_TexFilter_custom_sl96_pl96_embed512_hidden512_bs64_lr0.001_drop0.0_0  
+mse:0.17801572382450104, mae:0.2690582573413849
+
+ETTm1_96_96_ZhaoFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.34202253818511963, mae:0.37172532081604004
+
+ETTm1_96_96_PaiFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.33267515897750854, mae:0.373050332069397
+
+ETTm1_96_96_ZhaoFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.33482423424720764, mae:0.36754310131073
+
+ETTm1_96_96_ZhaoFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.35119232535362244, mae:0.37955033779144287
+
+ETTm1_96_96_ZhaoFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.35169798135757446, mae:0.3810119330883026
+
+ETTm1_96_96_ZhaoFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.35169798135757446, mae:0.3810119330883026
+
+ETTm1_96_96_PaiFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.33097410202026367, mae:0.3689999580383301
+
+ETTm1_96_96_PaiFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.33097410202026367, mae:0.3689999580383301
+
+ETTm1_96_96_PaiFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.3467164635658264, mae:0.37790408730506897
+
+ETTm1_96_96_PaiFilter_ETTm1_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.3533589541912079, mae:0.3826271891593933
+
+luoxuan_96_96_PaiFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.004081354010850191, mae:0.020514754578471184
+
+luoxuan_96_96_PaiFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.004718470852822065, mae:0.02296466752886772
+
+luoxuan_96_96_DLinear_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.0033553848043084145, mae:0.025056997314095497
+
+luoxuan_96_96_DLinear_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.0033553848043084145, mae:0.025056997314095497
+
+luoxuan_96_96_ZhaoFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.01541598979383707, mae:0.08703218400478363
+
+luoxuan_96_96_ZhaoFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.01541598979383707, mae:0.08703218400478363
+
+luoxuan_96_96_ZhaoFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.01541598979383707, mae:0.08703218400478363
+
+luoxuan_96_96_PaiFilter_custom_sl96_pl96_embed128_hidden256_bs32_lr0.01_drop0_0  
+mse:0.004718470852822065, mae:0.02296466752886772
+
